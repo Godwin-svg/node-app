@@ -1,0 +1,12 @@
+{
+    "name": "signup-app",
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+    "start": "node server.js",
+    "build": "rm -rf build && mkdir build && cp -r public/* build/"
+    },
+    "dependencies": {
+    "express": "^4.18.2"
+    }
+    }
